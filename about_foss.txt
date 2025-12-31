@@ -1,0 +1,6 @@
+git init
+git add about_foss.txt
+git commit -m "Initial commit: added about_foss.txt"
+git branch -M main
+git remote add origin https://github.com/username/foss-assignment.git
+git push -u origin main
